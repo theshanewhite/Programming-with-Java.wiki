@@ -13,7 +13,6 @@ This is more normal text.
 
 More normal text again.
 
-    if(key == ‘a’) {
-       fill(100, 0, 0);
-       ellipse(100, 40, 30, 30);
+    if(key == ‘a’ || key == ‘b’) {
+        //CODE!
     }
