@@ -13,6 +13,16 @@ This is more normal text.
 
 More normal text again.
 
-    if(key == ‘a’ || key == ‘b’) {
-        //CODE!
+    void setup(){    
+        size(500,500);
+    }
+    
+    void draw(){
+    }
+    
+    void face(){   
+        ellipse(50,50,100,100);
+        ellipse(30,30,15,15);
+        ellipse(70,30,15,15);
+        ellipse(50,70,40,15);
     }
