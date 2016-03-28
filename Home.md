@@ -1,10 +1,9 @@
 #Programming with Java
 
 ```
-void setup(){
-  size(500,500);
-  background(0);
-  noFill();
+void draw(){
+  stroke(random(256),random(256),random(256));
+  ellipse(mouseX,mouseY,20,20);
 }
 ```
 This is normal text.
