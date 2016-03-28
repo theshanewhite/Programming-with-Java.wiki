@@ -1,5 +1,12 @@
 #Programming with Java
 
+```
+void setup(){
+  size(500,500);
+  background(0);
+  noFill();
+}
+```
 This is normal text.
 
 `ellipse(12,13,14,15); //this is inline code`
