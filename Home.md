@@ -1,6 +1,6 @@
 #Programming with Java
 
-```
+```java
 void draw(){
   stroke(random(256),random(256),random(256));
   ellipse(mouseX,mouseY,20,20);
