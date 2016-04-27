@@ -1,5 +1,5 @@
 ```
-background(0);
+size (200, 200);
 ```
 `stroke(red,green,blue);`
 `strokeWeight(thickness);`
