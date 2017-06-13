@@ -8,6 +8,15 @@ steelHelmet = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.HEAD);
 steelChestplate = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.CHEST);
 steelLeggings = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.LEGS);
 steelBoots = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.FEET);
+
+renderItem.getItemModelMesher().register(steelHelmet, 0, 
+   new ModelResourceLocation(BaseMod.MODID + ":" + ((SteelArmor) steelHelmet).getName(), "inventory"));
+renderItem.getItemModelMesher().register(steelChestplate, 0, 
+   new ModelResourceLocation(BaseMod.MODID + ":" + ((SteelArmor) steelChestplate).getName(), "inventory"));
+renderItem.getItemModelMesher().register(steelLeggings, 0, 
+   new ModelResourceLocation(BaseMod.MODID + ":" + ((SteelArmor) steelLeggings).getName(), "inventory"));
+renderItem.getItemModelMesher().register(steelBoots, 0, 
+   new ModelResourceLocation(BaseMod.MODID + ":" + ((SteelArmor) steelBoots).getName(), "inventory"));
 ```
 `stroke(red,green,blue);`
 `strokeWeight(thickness);`
