@@ -1,4 +1,23 @@
 ```java
+public class SteelSword extends ItemSword
+{
+	private final String name = "SteelSword";
+	
+	public ExampleSword(ToolMaterial material)
+	{
+		super(material);
+		setRegistryName(name);
+		setUnlocalizedName(BaseMod.MODID + "_" + name);
+		setCreativeTab(ExampleCode.exampleTab);
+		GameRegistry.register(this);
+	}
+	
+	public String getName()
+	{
+		return name;
+	}
+}
+
 public static ToolMaterial exampleToolMaterial = EnumHelper.addToolMaterial(
    "exampleToolMaterial", 3, 192, 5.0F, 1.5F, 12);
 public static ArmorMaterial exampleArmorMaterial = EnumHelper.addArmorMaterial(
