@@ -18,6 +18,7 @@ public class SteelSword extends ItemSword
 	}
 }
 
+
 public static ToolMaterial exampleToolMaterial = EnumHelper.addToolMaterial(
    "exampleToolMaterial", 3, 192, 5.0F, 1.5F, 12);
 public static ArmorMaterial exampleArmorMaterial = EnumHelper.addArmorMaterial(
@@ -36,6 +37,10 @@ renderItem.getItemModelMesher().register(steelLeggings, 0, new ModelResourceLoca
    BaseMod.MODID + ":" + ((SteelArmor) steelLeggings).getName(), "inventory"));
 renderItem.getItemModelMesher().register(steelBoots, 0, new ModelResourceLocation(
    BaseMod.MODID + ":" + ((SteelArmor) steelBoots).getName(), "inventory"));
+
+renderItem.getItemModelMesher().register(exampleSword, 0, new ModelResourceLocation(
+   BaseMod.MODID + ":" + ((ExampleSword) exampleSword).getName(), "inventory"));
+
 ```
 `stroke(red,green,blue);`
 `strokeWeight(thickness);`
