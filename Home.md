@@ -4,10 +4,10 @@ public static ToolMaterial exampleToolMaterial = EnumHelper.addToolMaterial(
 public static ArmorMaterial exampleArmorMaterial = EnumHelper.addArmorMaterial(
    "exampleArmorMaterial", "wurscht", 20, new int[] {6, 16, 12, 6}, 12, null, 0);
 
-		steelHelmet = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.HEAD);
-		steelChestplate = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.CHEST);
-		steelLeggings = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.LEGS);
-		steelBoots = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.FEET);
+steelHelmet = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.HEAD);
+steelChestplate = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.CHEST);
+steelLeggings = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.LEGS);
+steelBoots = new SteelArmor(steelArmorMaterial, 0, EntityEquipmentSlot.FEET);
 ```
 `stroke(red,green,blue);`
 `strokeWeight(thickness);`
