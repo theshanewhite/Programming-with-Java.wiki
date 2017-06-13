@@ -18,6 +18,12 @@
 			armorTypeName = "Boots";
 			break;
 		}
+
+		setUnlocalizedName(BaseMod.MODID + "_" + name + armorTypeName);
+		setRegistryName(name+armorTypeName);
+		setCreativeTab(ExampleCode.exampleTab);
+		
+		GameRegistry.register(this);
 ```
 `stroke(red,green,blue);`
 `strokeWeight(thickness);`
