@@ -1,21 +1,23 @@
 ```java
-	public void addBlue(int[] a){
-	  for(int i=2; i < a.length-3; i++){
-	    a[i]++;
-	  }
-	}
-
-	void addGreen(int[] a){
-	  for(int i=2; i < a.length-3; i++){
-	    a[i] += 0x00000100;
-	  }
-	}
-
-	void addRed(int[] a){
-	  for(int i=2; i < a.length-3; i++){
-	    a[i] += 0x00010000;
-	  }
-	}
+		
+		switch (armorType.getSlotIndex())
+		{
+		case 4:
+			armorTypeName = "Helmet";
+			break;
+			
+		case 3:
+			armorTypeName = "Chestplate";
+			break;
+			
+		case 2:
+			armorTypeName = "Leggings";
+			break;
+			
+		case 1:
+			armorTypeName = "Boots";
+			break;
+		}
 ```
 `stroke(red,green,blue);`
 `strokeWeight(thickness);`
